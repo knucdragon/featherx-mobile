@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 시스템의 밝음·어두움을 따름 -->
+    <style name="Theme.Feather" parent="android:Theme.DeviceDefault.DayNight">
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:colorAccent">@color/feather_accent</item>
+        <item name="android:colorPrimary">@color/feather_accent</item>
+        <item name="android:windowBackground">@color/feather_bg</item>
+        <item name="android:statusBarColor">@color/feather_bg</item>
+        <item name="android:navigationBarColor">@color/feather_bg</item>
+        <item name="android:windowLightStatusBar">@bool/feather_light_bars</item>
+        <item name="android:windowLightNavigationBar">@bool/feather_light_bars</item>
+        <item name="android:fontFamily">@font/pretendard_regular</item>
+    </style>
+</resources>

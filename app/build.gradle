@@ -1,0 +1,67 @@
+plugins {
+    id 'com.android.application'
+}
+
+def buildNumber = (System.getenv('BUILD_NUMBER') ?: '1').toInteger()
+
+android {
+    namespace 'com.feather.battery'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'com.feather.battery'
+        minSdk 30
+        targetSdk 35
+        versionCode buildNumber
+        versionName "0.1.${buildNumber}"
+        // 폰(ARM)과 자동 시험용 에뮬레이터(x86_64)만
+        ndk {
+            abiFilters 'arm64-v8a', 'armeabi-v7a', 'x86_64'
+        }
+    }
+
+    buildTypes {
+        release {
+            // 안 쓰는 코드를 빼서 가볍게
+            minifyEnabled true
+            shrinkResources true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+            // 공개 저장소에서는 임시(디버그) 열쇠로 서명. 배포 파일은 공개하지 않는 열쇠로 ci/sign.py가 다시 서명함
+            signingConfig signingConfigs.debug
+        }
+    }
+
+    buildFeatures {
+        buildConfig true
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    packaging {
+        resources {
+            excludes += ['META-INF/versions/9/OSGI-INF/MANIFEST.MF', 'META-INF/DEPENDENCIES',
+                         'org/bouncycastle/pqc/**', 'org/bouncycastle/x509/CertPathReviewerMessages_de.properties']
+        }
+    }
+
+    lint {
+        abortOnError false
+        checkReleaseBuilds false
+        textReport true
+        textOutput file('build/reports/lint.txt')
+        disable 'SetTextI18n', 'HardcodedText', 'IconMissingDensityFolder', 'GradleDependency', 'OldTargetApi', 'NewerVersionAvailable'
+    }
+}
+
+dependencies {
+    // 처음 한 번 무선 디버깅으로 권한을 받을 때만 씀
+    implementation 'com.github.MuntashirAkon:libadb-android:3.1.1'
+    implementation 'org.conscrypt:conscrypt-android:2.5.3'
+    implementation 'org.bouncycastle:bcpkix-jdk15to18:1.81'
+    // 시스템 진단(dumpsys) 직접 읽기
+    implementation 'org.lsposed.hiddenapibypass:hiddenapibypass:6.1'
+    testImplementation 'junit:junit:4.13.2'
+}

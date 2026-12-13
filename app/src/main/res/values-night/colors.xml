@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="feather_bg">#17171C</color>
+    <color name="feather_accent">#4D97FF</color>
+    <bool name="feather_light_bars">false</bool>
+</resources>

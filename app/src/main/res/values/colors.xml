@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#FFC93C</color>
+    <color name="feather_bg">#F2F4F6</color>
+    <color name="feather_accent">#3182F6</color>
+    <bool name="feather_light_bars">true</bool>
+</resources>
