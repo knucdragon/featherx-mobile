@@ -193,8 +193,10 @@ public class MainActivity extends Screen {
             LinearLayout t = new LinearLayout(this);
             t.setOrientation(LinearLayout.VERTICAL);
             t.setPadding(Ui.dp(this, 12), 0, 0, 0);
-            t.addView(Ui.text(this, "기본 감시 중", 16, Ui.TEXT, true));
-            t.addView(Ui.text(this, "정밀 감시를 켜면 배터리·위치를 쓴 이유까지 볼 수 있어요.", 13, Ui.SUB, false));
+            boolean lost = new Prefs(this).bool(Prefs.PAIRED, false);
+            t.addView(Ui.text(this, lost ? "정밀 감시가 풀렸어요" : "기본 감시 중", 16, Ui.TEXT, true));
+            t.addView(Ui.text(this, lost ? "폰 업데이트 등으로 권한이 풀렸을 수 있어요. 아래 버튼으로 다시 연결해 주세요."
+                    : "정밀 감시를 켜면 배터리·위치를 쓴 이유까지 볼 수 있어요.", 13, Ui.SUB, false));
             r.addView(t, new LinearLayout.LayoutParams(0, ViewGroup.LayoutParams.WRAP_CONTENT, 1));
             c.addView(r);
             Button a = Ui.small(this, "정밀 감시 켜기", true);

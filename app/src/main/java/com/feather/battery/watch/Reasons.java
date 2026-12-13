@@ -219,7 +219,8 @@ public final class Reasons {
                 out.add("마지막 위치 확인: " + com.feather.battery.core.Fmt.ago(op.lastMs) + " (앱을 쓰는 중)");
             }
             out.add(op.fine ? "정확한 위치(GPS급)를 받아요" : "대략적인 위치(동네 수준)를 받아요");
-            if (op.highPower) out.add("지금도 배터리를 많이 쓰는 고정밀 위치를 계속 받는 중이에요");
+            if (op.highPower) out.add("지금도 배터리를 많이 쓰는 고정밀 위치를 계속 받는 중이에요"
+                    + (op.highPowerDur > 60_000 ? " (" + com.feather.battery.core.Fmt.dur(op.highPowerDur) + "째)" : ""));
             else if (op.running) out.add("지금도 위치를 계속 받는 중이에요");
             else if (op.highPowerDur > 60_000) out.add("최근 고정밀 위치를 " + com.feather.battery.core.Fmt.dur(op.highPowerDur) + " 동안 받았어요");
             if (op.proxied) out.add("구글 Play 서비스를 거쳐 받았어요 (앱이 부탁하면 구글 서비스가 대신 받아 줌)");

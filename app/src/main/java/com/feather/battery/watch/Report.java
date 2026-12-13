@@ -45,7 +45,7 @@ public final class Report {
         if (r.dump) {
             r.bs = BatteryStats.read();
             r.ops = LocOps.read();
-            r.req = LocReq.read();
+            // 위치 요청 간격(dumpsys location)은 다른 사용자 권한이 있어야 보여서 읽지 않음 (가볍게)
             if (r.bs != null && r.bs.capacity > 0) r.capacity = r.bs.capacity;
         }
         if (r.capacity <= 0) {
