@@ -188,7 +188,7 @@ public class DetailActivity extends Screen {
         } else {
             BatteryStats.Uid u = report.uidStats(this, pkg);
             Usage.App use = report.day == null ? null : report.day.get(pkg);
-            List<String> ev = Reasons.locationEvidence(this, pkg, op, rq, u, use, report.lastUsed(pkg), hours);
+            List<String> ev = Reasons.locationEvidence(this, pkg, op, rq, u, use, lastUsed(), hours);
             c.addView(Ui.text(this, "확인된 사실", 13, Ui.FAINT, true));
             if (ev.isEmpty()) c.addView(Ui.text(this, "최근 위치를 확인한 기록이 없어요.", 14, Ui.SUB, false));
             for (String e : ev) c.addView(Ui.text(this, "· " + e, 14, Ui.TEXT, false));
@@ -199,10 +199,15 @@ public class DetailActivity extends Screen {
             c.addView(Ui.text(this, "이런 앱은 보통", 13, Ui.FAINT, true));
             c.addView(Ui.text(this, common + ".", 14, Ui.TEXT, false));
         }
-        String verdict = Reasons.locationVerdict(this, pkg, op, report.lastUsed(pkg), hours, always);
+        String verdict = Reasons.locationVerdict(this, pkg, op, lastUsed(), hours, always);
         boolean bad = verdict.contains("바꾸");
         c.addView(Ui.box(this, verdict, bad ? Ui.WARN_SOFT : Ui.OK_SOFT, bad ? Ui.WARN : Ui.OK));
         root.addView(c);
+    }
+
+    /** 마지막으로 연 때. 화면이 없는 앱(시스템 서비스)은 '연다'는 게 없어서 모름(-1)으로 둠 */
+    private long lastUsed() {
+        return Apps.launchable(this, pkg) ? report.lastUsed(pkg) : -1;
     }
 
     private void actions() {

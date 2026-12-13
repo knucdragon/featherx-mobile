@@ -108,6 +108,7 @@ public class TestReceiver extends BroadcastReceiver {
                 Map<String, LocOps.Pkg> ops = LocOps.parse(raw);
                 Map<String, LocReq.Pkg> req = LocReq.parse(raw2);
                 t("loc bytes=" + raw.length() + "/" + raw2.length() + " dumpMs=" + (t1 - t0) + " ops=" + ops.size() + " req=" + req.size());
+                t("loc rawhead " + raw2.substring(0, Math.min(400, raw2.length())).replace('\n', '|'));
                 if (pkg != null) {
                     LocOps.Pkg o = ops.get(pkg);
                     LocReq.Pkg q = req.get(pkg);

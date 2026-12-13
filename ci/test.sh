@@ -187,7 +187,10 @@ tapfind find "Use wireless debugging" && sleep 3
 tapfind find "Always allow" && sleep 1
 tapfind exact "Allow" && sleep 4
 shot 60_pair_wireless
-for i in $(seq 1 5); do tapfind find "pairing code" && { sleep 4; break; }; sleep 2; done
+for i in $(seq 1 6); do
+  tapfind find "pairing code" && { sleep 4; break; }
+  adb shell input swipe $((W/2)) $((H*7/10)) $((W/2)) $((H*3/10)) 300; sleep 2
+done
 uidump
 CODE=$(python3 ci/ui.py "$OUT/ui.xml" code)
 shot 61_pair_code

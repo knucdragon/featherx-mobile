@@ -68,6 +68,9 @@ public final class BatteryStats {
 
         void finish() {
             if (wakeMs == 0) wakeMs = wakeSum;
+            // 상태별 값이 일부 항목(CPU)만 나눠 적힌 버전이면 믿지 않음 (안드로이드 14)
+            double st = Math.max(0, mahFg) + Math.max(0, mahBg) + Math.max(0, mahFgs) + Math.max(0, mahCached);
+            if (mah > 0 && st < mah * 0.3) mahFg = mahBg = mahFgs = mahCached = -1;
             Comparator<Named> byMs = (a, b) -> Long.compare(b.ms, a.ms);
             wakelocks.sort(byMs);
             jobs.sort(byMs);
@@ -118,6 +121,7 @@ public final class BatteryStats {
     public static Result parse(String text) {
         Result r = new Result();
         Uid cur = null;
+        Uid pendingComp = null;
         boolean inPower = false;
         try (BufferedReader br = new BufferedReader(new StringReader(text))) {
             String line;
@@ -134,6 +138,19 @@ public final class BatteryStats {
                         r.capacity = num(cm.group(1));
                         continue;
                     }
+                    if (pendingComp != null) {
+                        // 안드로이드 16: 무엇에 썼는지가 다음 줄에 나옴 (첫 줄만 씀)
+                        String t = line.trim();
+                        if (!t.startsWith("UID ") && !t.startsWith("(") && t.contains("=")) {
+                            Matcher c = COMP.matcher(t);
+                            while (c.find()) {
+                                double v = num(c.group(2));
+                                if (v > 0) pendingComp.comp.merge(c.group(1), v, Double::sum);
+                            }
+                        }
+                        pendingComp = null;
+                        if (!t.startsWith("UID ")) continue;
+                    }
                     Matcher pm = POWER_UID.matcher(line);
                     if (pm.find()) {
                         int uid = appUid(pm.group(1));
@@ -142,8 +159,9 @@ public final class BatteryStats {
                             u.mah = num(pm.group(2));
                             r.hasPower = true;
                             String rest = pm.group(3);
-                            int paren = rest.indexOf('(');
-                            String states = paren >= 0 ? rest.substring(0, paren) : rest;
+                            int paren = rest.indexOf("( ");
+                            // 상태별 값 뒤 괄호 속 시간 "(3m 15s)"는 지우고 읽음
+                            String states = (paren >= 0 ? rest.substring(0, paren) : rest).replaceAll("\\([^)]*\\)", " ");
                             Matcher sm = STATE_PART.matcher(states);
                             while (sm.find()) {
                                 double v = num(sm.group(2));
@@ -167,6 +185,8 @@ public final class BatteryStats {
                                     double v = num(c.group(2));
                                     if (v > 0) u.comp.merge(c.group(1), v, Double::sum);
                                 }
+                            } else {
+                                pendingComp = u;
                             }
                         }
                         continue;

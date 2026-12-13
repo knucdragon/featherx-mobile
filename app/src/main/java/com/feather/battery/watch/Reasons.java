@@ -268,6 +268,8 @@ public final class Reasons {
         long idle = lastUsedMs > 0 ? System.currentTimeMillis() - lastUsedMs : lastUsedMs == 0 ? Long.MAX_VALUE : 0;
         if ((op != null && op.bgMs >= 0 || bgHours > 0) && idle > 86_400_000L)
             return "앱을 열지 않았는데도 위치를 확인하고 있어요. 꼭 필요한 앱이 아니면 위치를 '앱 사용 중에만 허용'으로 바꾸세요";
+        if (op != null && op.highPower && op.bgMs >= 0 && op.bgMs < 10 * 60_000L)
+            return "화면 밖에서 배터리를 많이 쓰는 정확한 위치(GPS)를 계속 받고 있어요. 길 안내·운동 기록 중이 아니라면 '앱 사용 중에만 허용'으로 바꾸세요";
         if (bgHours >= 3)
             return "화면을 안 볼 때도 자주 위치를 확인해요. 길 안내·가족 위치 공유처럼 꼭 필요한 앱이 아니면 '앱 사용 중에만 허용'을 권해요";
         if (background)
@@ -367,7 +369,7 @@ public final class Reasons {
             }
         }
         double bg = u.bgMah();
-        boolean mostlyBg = bg >= 0 && u.mah > 0 ? bg / u.mah > 0.5 : top < 10 * 60_000;
+        boolean mostlyBg = bg >= 0 && u.mahFg >= 0 ? bg > u.mahFg : bg >= 0 && u.mah > 0 ? bg / u.mah > 0.5 : top < 10 * 60_000;
         String what = biggest != null ? component(biggest) : null;
         if (mostlyBg) {
             return "화면에 띄워 쓴 시간(" + com.feather.battery.core.Fmt.dur(top) + ")보다 뒤에서 쓴 배터리가 많아요"

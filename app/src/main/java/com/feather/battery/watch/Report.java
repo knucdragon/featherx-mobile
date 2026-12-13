@@ -94,7 +94,7 @@ public final class Report {
                 r.pkg = pkg;
                 double bg = u.bgMah();
                 String main = mainCause(u);
-                String fg = "화면에 띄운 시간 " + Fmt.dur(u.topMs);
+                String fg = Apps.launchable(c, pkg) ? "화면에 띄운 시간 " + Fmt.dur(u.topMs) : "폰 기본 서비스";
                 r.sub = main == null ? fg : main + " · " + fg;
                 if (bs.hasPower && capacity > 0 && u.mah > 0) {
                     double pct = (anyBg && bg >= 0 ? bg : u.mah) / capacity * 100;

@@ -294,8 +294,10 @@ public class MainActivity extends Screen {
         }
         if (report.dump) {
             c.addView(Ui.divider(this));
-            c.addView(Ui.text(this, "정밀 감시 켜짐 ✓  확인할 때마다 1초 안쪽으로 시스템 기록만 읽고 바로 쉬어요"
-                    + (p.getLong("last_took", 0) > 0 ? " (지난번 " + p.getLong("last_took", 0) / 100 / 10.0 + "초)" : "") + ".", 13, Ui.SUB, false));
+            long took = p.getLong("last_took", 0);
+            String t = took <= 0 ? "" : took < 100 ? " (지난번 0.1초 미만)"
+                    : " (지난번 " + String.format(java.util.Locale.ROOT, "%.1f", took / 1000.0) + "초)";
+            c.addView(Ui.text(this, "정밀 감시 켜짐 ✓  확인할 때마다 시스템 기록만 잠깐 읽고 바로 쉬어요" + t + ".", 13, Ui.SUB, false));
         }
         root.addView(c);
     }
