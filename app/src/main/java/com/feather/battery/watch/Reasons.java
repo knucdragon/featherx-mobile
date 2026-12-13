@@ -80,7 +80,7 @@ public final class Reasons {
             {"work", "예약 작업"}, {"worker", "예약 작업"}, {"job", "예약 작업"}, {"task", "예약 작업"},
     };
 
-    /** 작업 이름을 낱말로 나눔 (*job*/com.x/.UploadWorker → job, com, x, upload, worker) */
+    /** 작업 이름을 낱말로 나눔 (예: com.x/.UploadWorker → com, x, upload, worker) */
     static List<String> tokens(String name) {
         List<String> out = new ArrayList<>();
         StringBuilder cur = new StringBuilder();
@@ -120,7 +120,7 @@ public final class Reasons {
         return null;
     }
 
-    /** 사람에게 보여 줄 짧은 작업 이름 (*job*/com.x/.sync.UploadWorker → UploadWorker) */
+    /** 사람에게 보여 줄 짧은 작업 이름 (예: 예약 작업 com.x/.sync.UploadWorker → UploadWorker) */
     public static String shortName(String name) {
         String s = name;
         for (String p : new String[]{"*job*/", "*sync*/", "*walarm*:", "*alarm*:", "*gms_scheduler*/"}) {

@@ -36,7 +36,7 @@ public class TrackingService extends Service {
         } catch (SecurityException e) {
             Log.w("FeatherProbe", "no permission", e);
         }
-        new Handler(Looper.getMainLooper()).postDelayed(this::stopSelf, 10 * 60_000L);
+        new Handler(Looper.getMainLooper()).postDelayed(() -> stopSelf(), 10 * 60_000L);
         return START_NOT_STICKY;
     }
 
