@@ -126,11 +126,11 @@ public class StatsActivity extends Screen {
         LinearLayout s1 = Ui.row(this);
         addStat(s1, d.drop + "%", "줄어든 양");
         addStat(s1, d.rate() >= 0 ? Fmt.pct(d.rate()) : "-", "시간당 평균");
-        addStat(s1, d.chgMs > 0 ? Fmt.dur(d.chgMs) : "없음", "충전한 시간");
+        addStat(s1, d.chgMs > 0 ? Fmt.durShort(d.chgMs) : "없음", "충전한 시간");
         c.addView(s1);
         c.addView(Ui.gap(this, 8));
         LinearLayout s2 = Ui.row(this);
-        addStat(s2, d.offMs > 0 ? Fmt.dur(d.offMs) : "-", "화면 꺼진 시간");
+        addStat(s2, d.offMs > 0 ? Fmt.durShort(d.offMs) : "-", "화면 꺼진 시간");
         addStat(s2, d.charged > 0 ? d.charged + "%" : "-", "충전한 양");
         addStat(s2, d.alerts + "번", "보낸 알림");
         c.addView(s2);
@@ -177,7 +177,7 @@ public class StatsActivity extends Screen {
         LinearLayout s1 = Ui.row(this);
         addStat(s1, Math.round(total / (double) days) + "%", "하루 평균 사용");
         addStat(s1, batt > 30 * 60_000L ? Fmt.pct(total / (batt / 3_600_000.0)) : "-", "시간당 평균");
-        addStat(s1, chg > 0 ? Fmt.dur(chg / days) : "-", "하루 충전 시간");
+        addStat(s1, chg > 0 ? Fmt.durShort(chg / days) : "-", "하루 충전 시간");
         c.addView(s1);
         c.addView(Ui.gap(this, 14));
         c.addView(Ui.text(this, "날마다 줄어든 양 (충전한 양은 빼고 합침)", 13, Ui.FAINT, true));

@@ -23,6 +23,15 @@ if cmd == 'find':
                 x1, y1, x2, y2 = map(int, m)
                 print((x1 + x2) // 2, (y1 + y2) // 2)
                 break
+elif cmd == 'exact':
+    want = sys.argv[3].lower()
+    for n in nodes:
+        if (n.get('text') or '').strip().lower() == want:
+            m = re.findall(r'\d+', n.get('bounds', ''))
+            if len(m) == 4:
+                x1, y1, x2, y2 = map(int, m)
+                print((x1 + x2) // 2, (y1 + y2) // 2)
+                break
 elif cmd == 'code':
     for n in nodes:
         t = (n.get('text') or '').replace(' ', '')

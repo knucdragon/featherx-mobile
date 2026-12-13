@@ -16,6 +16,14 @@ public final class Fmt {
         return (h / 24) + "일 " + (h % 24) + "시간";
     }
 
+    /** 칸이 좁을 때: 3분, 5.5시간, 12시간 */
+    public static String durShort(long ms) {
+        if (ms < 3_600_000L) return Math.max(0, ms / 60000) + "분";
+        double h = ms / 3_600_000.0;
+        if (h < 10) return String.format(Locale.ROOT, "%.1f", h).replace(".0", "") + "시간";
+        return Math.round(h) + "시간";
+    }
+
     public static String ago(long ms) {
         if (ms < 0) return "-";
         if (ms < 60000) return "방금";

@@ -68,8 +68,9 @@ open "app:$PROBE:loc" 8
 shot 12_basic_detail
 back
 
-# 3) 정밀 감시: 페어링이 하는 것과 같은 권한을 셸로 줌
+# 3) 정밀 감시: 페어링이 하는 것과 같은 권한을 셸로 줌 (Adb.grant와 같음)
 adb shell pm grant $APP android.permission.DUMP
+adb shell pm grant $APP android.permission.PACKAGE_USAGE_STATS
 send --es cmd perm
 waitfor "perm usage=true dump=true" 20
 send --es cmd tick
@@ -165,39 +166,36 @@ shot 54_big_detail
 back
 adb shell settings put system font_scale 1.0
 
-# 7) 무선 디버깅 페어링 실제 시험 (에뮬레이터가 지원하면): DUMP를 회수하고 앱이 스스로 다시 받는지
+# 7) 무선 디버깅 페어링 실제 시험 (에뮬레이터가 지원하면): 권한을 회수하고 앱이 스스로 다시 받는지
 adb shell pm revoke $APP android.permission.DUMP || true
+adb shell pm revoke $APP android.permission.PACKAGE_USAGE_STATS || true
 adb shell settings put global development_settings_enabled 1
 adb shell svc wifi enable || true
 sleep 5
-adb shell settings put global adb_wifi_enabled 1
-sleep 3
 send --es cmd pair
 waitfor "pair started" 20
+uidump() { adb shell uiautomator dump /sdcard/ui.xml > /dev/null 2>&1; adb pull /sdcard/ui.xml "$OUT/ui.xml" > /dev/null 2>&1; }
+tapfind() { uidump; XY=$(python3 ci/ui.py "$OUT/ui.xml" "$1" "$2"); [ -n "$XY" ] && adb shell input tap $XY && return 0; return 1; }
 adb shell am start -a android.settings.APPLICATION_DEVELOPMENT_SETTINGS > /dev/null
 sleep 4
-CODE=""
 for i in $(seq 1 14); do
-  adb shell uiautomator dump /sdcard/ui.xml > /dev/null 2>&1; adb pull /sdcard/ui.xml "$OUT/ui.xml" > /dev/null 2>&1
-  XY=$(python3 ci/ui.py "$OUT/ui.xml" find "Wireless debugging")
-  if [ -n "$XY" ]; then adb shell input tap $XY; sleep 4; break; fi
+  tapfind find "Wireless debugging" && { sleep 4; break; }
   adb shell input swipe $((W/2)) $((H*7/10)) $((W/2)) $((H*3/10)) 300; sleep 1
 done
+# 스위치 켜기 → '이 네트워크에서 항상 허용' → 허용
+tapfind find "Use wireless debugging" && sleep 3
+tapfind find "Always allow" && sleep 1
+tapfind exact "Allow" && sleep 4
 shot 60_pair_wireless
-for i in $(seq 1 4); do
-  adb shell uiautomator dump /sdcard/ui.xml > /dev/null 2>&1; adb pull /sdcard/ui.xml "$OUT/ui.xml" > /dev/null 2>&1
-  XY=$(python3 ci/ui.py "$OUT/ui.xml" find "pairing code")
-  if [ -n "$XY" ]; then adb shell input tap $XY; sleep 4; break; fi
-  sleep 2
-done
-adb shell uiautomator dump /sdcard/ui.xml > /dev/null 2>&1; adb pull /sdcard/ui.xml "$OUT/ui.xml" > /dev/null 2>&1
+for i in $(seq 1 5); do tapfind find "pairing code" && { sleep 4; break; }; sleep 2; done
+uidump
 CODE=$(python3 ci/ui.py "$OUT/ui.xml" code)
 shot 61_pair_code
 echo "pair code=[$CODE]" | tee "$OUT/pair.txt"
 if [ -n "$CODE" ]; then
   sleep 3
   send --es cmd pair --es code "$CODE"
-  for i in $(seq 1 60); do
+  for i in $(seq 1 90); do
     adb logcat -d -s FeatherBattery:* | grep -q -E "pairing: grant|pairing failed" && break
     sleep 1
   done
@@ -206,10 +204,12 @@ fi
 send --es cmd pairstate
 waitfor "pairstate" 20
 adb logcat -d -s FeatherBattery:* | grep -i -E "pair|adb:" | tail -n 30 >> "$OUT/pair.txt"
-adb shell settings get global adb_wifi_enabled >> "$OUT/pair.txt" 2>&1 || true
+echo "adb_wifi_enabled=$(adb shell settings get global adb_wifi_enabled)" >> "$OUT/pair.txt" 2>&1 || true
+shot 62_pair_after
 adb shell input keyevent KEYCODE_BACK
 adb shell input keyevent KEYCODE_HOME
 adb shell pm grant $APP android.permission.DUMP || true
+adb shell pm grant $APP android.permission.PACKAGE_USAGE_STATS || true
 
 # 8) 무작위 터치 1,500번
 adb shell am start -n $APP/.ui.MainActivity

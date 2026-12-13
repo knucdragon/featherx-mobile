@@ -21,9 +21,13 @@ public final class Perms {
                 c.getPackageName()) == AppOpsManager.MODE_ALLOWED;
     }
 
-    /** 시스템 기록 읽기 권한 (정밀 감시) */
+    /**
+     * 시스템 기록 읽기 권한 (정밀 감시). 배터리·권한 기록은 DUMP와 '사용 정보' 권한을 둘 다 봐서
+     * 둘 다 받아야 함 (무선 디버깅 연결 때 함께 받음)
+     */
     public static boolean dump(Context c) {
-        return c.checkSelfPermission("android.permission.DUMP") == PackageManager.PERMISSION_GRANTED;
+        return c.checkSelfPermission("android.permission.DUMP") == PackageManager.PERMISSION_GRANTED
+                && c.checkSelfPermission("android.permission.PACKAGE_USAGE_STATS") == PackageManager.PERMISSION_GRANTED;
     }
 
     public static boolean notifications(Context c) {
