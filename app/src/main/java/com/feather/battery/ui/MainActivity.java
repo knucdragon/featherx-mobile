@@ -235,7 +235,7 @@ public class MainActivity extends Screen {
             Button more = Ui.textButton(this, moreBat ? "접기" : "더 보기 (" + (bat.size() - SHOW) + "개)");
             more.setOnClickListener(v -> {
                 moreBat = !moreBat;
-                refresh();
+                redraw();
             });
             c.addView(more);
         }
@@ -261,7 +261,7 @@ public class MainActivity extends Screen {
             Button more = Ui.textButton(this, moreLoc ? "접기" : "더 보기 (" + (loc.size() - SHOW) + "개)");
             more.setOnClickListener(v -> {
                 moreLoc = !moreLoc;
-                refresh();
+                redraw();
             });
             c.addView(more);
         }

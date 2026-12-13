@@ -99,7 +99,7 @@ public class AdviceActivity extends Screen {
             Button more = Ui.textButton(this, moreUnused ? "접기" : "더 보기 (" + (count - 5) + "개)");
             more.setOnClickListener(v -> {
                 moreUnused = !moreUnused;
-                refresh();
+                redraw();
             });
             c.addView(more);
         }

@@ -110,6 +110,18 @@ public abstract class Screen extends Activity {
         }, "load").start();
     }
 
+    /** 자료를 다시 읽지 않고 화면만 다시 그림 (더 보기·접기 등) */
+    protected void redraw() {
+        if (isFinishing() || isDestroyed()) return;
+        root.removeAllViews();
+        header();
+        try {
+            render();
+        } catch (Throwable t) {
+            L.w("render", t);
+        }
+    }
+
     protected void header() {
         LinearLayout r = Ui.row(this);
         r.setPadding(0, Ui.dp(this, 8), 0, Ui.dp(this, 16));
