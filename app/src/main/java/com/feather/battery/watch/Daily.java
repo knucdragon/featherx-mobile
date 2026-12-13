@@ -187,8 +187,14 @@ public final class Daily {
     /** 배터리 사용 점수 (ms 단위로 맞춤) */
     public static double score(JSONArray v) {
         if (v == null) return 0;
-        return v.optDouble(History.WAKE) + v.optDouble(History.JOB) + 2 * v.optDouble(History.GPS) + v.optDouble(History.CPU)
-                + v.optDouble(History.FGS) / 4 + v.optDouble(History.ALARM) * 20_000 + v.optDouble(History.MAH) * 60_000;
+        double[] a = new double[History.VIS + 1];
+        for (int i = 0; i < a.length; i++) a[i] = v.optDouble(i, 0);
+        return score(a);
+    }
+
+    public static double score(double[] v) {
+        return v[History.WAKE] + v[History.JOB] + 2 * v[History.GPS] + v[History.CPU]
+                + v[History.FGS] / 4 + v[History.ALARM] * 20_000 + v[History.MAH] * 60_000;
     }
 
     private static void write(Context c, JSONObject all) {

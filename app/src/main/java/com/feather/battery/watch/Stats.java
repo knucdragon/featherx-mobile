@@ -111,11 +111,7 @@ public final class Stats {
                 }
             }
         }
-        for (App a : out.values()) {
-            JSONArray tmp = new JSONArray();
-            for (double x : a.sum) tmp.put(x);
-            a.score = Daily.score(tmp) + a.fgsOffMs / 2.0;
-        }
+        for (App a : out.values()) a.score = Daily.score(a.sum) + a.fgsOffMs / 2.0;
         return out;
     }
 
