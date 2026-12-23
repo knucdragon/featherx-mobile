@@ -1,0 +1,40 @@
+{
+ "updated": "2026-12-24",
+ "about": "깃털x 모바일 앱 자동 업데이트 목록 — 배포한 판만",
+ "apps": {
+  "com.featherx.tube": {
+   "name": "깃털 튜브",
+   "ver": "0.7.4.37",
+   "code": 704037,
+   "size": 6391083,
+   "sha256": "67e518a3d0d71b002d004bbd412863444525bb9d57140e3251d1c0a291886bdd",
+   "drive": "1DE-LqWhGbGJfxAVSDb0HiyppKn8lRf8g",
+   "notes": [
+    "자동 업데이트 — 새 판이 나오면 알아서 바뀜"
+   ]
+  },
+  "com.featherx.tube.car": {
+   "name": "카튜브",
+   "ver": "0.7.4.37",
+   "code": 704037,
+   "size": 6393495,
+   "sha256": "dc5f40814272722a4a90e19508dc67baf0d4aa5a271abe8811f8647d732269cf",
+   "drive": "1rSsnEJ6xPoSvMnAHsvv25QmwMNeMcEWe",
+   "notes": [
+    "자동 업데이트 — 새 판이 나오면 알아서 바뀜"
+   ]
+  },
+  "com.featherx.music": {
+   "name": "깃털뮤직",
+   "ver": "0.1.2.37",
+   "code": 102037,
+   "size": 6383030,
+   "sha256": "a5842752ec3a61ef88fa94b020bef1e4e016d3405507de0408822091dfd25f4c",
+   "drive": "1vcoIz0D4PY-tqEW2XsryBDtNX2_gcqCF",
+   "notes": [
+    "자동 업데이트 — 새 판이 나오면 알아서 바뀜",
+    "차트 새로 받기 설정·기준 시각"
+   ]
+  }
+ }
+}
