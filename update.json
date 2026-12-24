@@ -26,14 +26,14 @@
   },
   "com.featherx.music": {
    "name": "깃털뮤직",
-   "ver": "0.1.4.41",
-   "code": 104041,
-   "size": 6442150,
-   "sha256": "33ae225006a0843d886b7bdb232d9e6056587037a7ed65cbcd6e03b2db3c5964",
-   "drive": "1Me9zHIWA3SaKrctCh3t206g9r8h46vzo",
+   "ver": "0.1.4.42",
+   "code": 104042,
+   "size": 6442538,
+   "sha256": "bc166fe06bb2cd3d0baa0f698ff4668c6cd4b3c26e566521a8690b9629eef1a9",
+   "drive": "1SKSZUgX13I69wlkLUMEMTgnJ54uro781",
    "notes": [
-    "키즈 모드 — 동요 차트·추천·검색·보관함",
-    "안드로이드 오토 — 홈·차트·장르·보관함 탭, 섞어 듣기"
+    "키즈 모드 — 오른쪽 위 🧸 키즈 (동요만)",
+    "안드로이드 오토: 홈·차트·장르·보관함"
    ]
   }
  }
