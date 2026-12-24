@@ -4,36 +4,35 @@
  "apps": {
   "com.featherx.tube": {
    "name": "깃털 튜브",
-   "ver": "0.7.4.42",
-   "code": 704042,
-   "size": 6424687,
-   "sha256": "d7e99be5c82ca99bab8a3ffa456cab27d25a23e4a57870fbc6c1c297235d2c96",
-   "drive": "1OoRVXVQoug6F9dh2oNvfUj1fSX3EROpI",
+   "ver": "0.7.5.43",
+   "code": 705043,
+   "size": 6441811,
+   "sha256": "7e03bb1ccd0797b448cff17c314117ef6e6647df0cbae2b35c532ed74bb19ba7",
+   "drive": "1RwR0wnMg6dWDqYq_KCzlMoGhUHUo3u-_",
    "notes": [
-    "곡 찾기 — 멜론 '상어 가족'도 유튜브 뮤직 '아기상어'로 찾음"
+    "어린이용 영상(핑크퐁·뽀로로·동요)도 재생 — 막히면 두 번째 통로로 다시 받음"
    ]
   },
   "com.featherx.tube.car": {
    "name": "카튜브",
-   "ver": "0.7.4.42",
-   "code": 704042,
-   "size": 6427099,
-   "sha256": "a0dff058512ce2a3af0b59a19e373723660ca3e7e86dfeb94cb4f9d1918b6ba8",
-   "drive": "1DXCYB28Csb9_wXrtpVgxOxkAY0Yu0zoz",
+   "ver": "0.7.5.43",
+   "code": 705043,
+   "size": 6444227,
+   "sha256": "52a5ec49c91722c74207a2274e31557da68896ef6a1622f81d49d3dcd0576bfc",
+   "drive": "1OxgQiG66mA1k7L0bynxaXKh_QmuSnnjo",
    "notes": [
-    "곡 찾기 — 멜론 '상어 가족'도 유튜브 뮤직 '아기상어'로 찾음"
+    "어린이용 영상(핑크퐁·뽀로로·동요)도 재생 — 막히면 두 번째 통로로 다시 받음"
    ]
   },
   "com.featherx.music": {
    "name": "깃털뮤직",
-   "ver": "0.1.4.42",
-   "code": 104042,
-   "size": 6442538,
-   "sha256": "bc166fe06bb2cd3d0baa0f698ff4668c6cd4b3c26e566521a8690b9629eef1a9",
-   "drive": "1SKSZUgX13I69wlkLUMEMTgnJ54uro781",
+   "ver": "0.1.5.43",
+   "code": 105043,
+   "size": 6458198,
+   "sha256": "28c094357a0697bda0851648daa88c3b469e5d5a3643f1df0d2a52db1f762dfb",
+   "drive": "130OIeypBCCxggaljXoW69sHhsFSm9tTf",
    "notes": [
-    "키즈 모드 — 오른쪽 위 🧸 키즈 (동요만)",
-    "안드로이드 오토: 홈·차트·장르·보관함"
+    "어린이용 영상(핑크퐁·뽀로로·동요)도 재생 — 막히면 두 번째 통로로 다시 받음"
    ]
   }
  }
