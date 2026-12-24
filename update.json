@@ -4,38 +4,38 @@
  "apps": {
   "com.featherx.tube": {
    "name": "깃털 튜브",
-   "ver": "0.7.6.48",
-   "code": 706048,
-   "size": 6465163,
-   "sha256": "d99ee196e127e8e87d13f07c36af0e85fc3ee3e98c7aa04a36eefe8b26fcf822",
-   "drive": "1CsMsl_XzbG30_t-yH4yZ_ILEJURs8BW8",
+   "ver": "0.7.7.51",
+   "code": 707051,
+   "size": 6465739,
+   "sha256": "2514dccfb4a83613cf0a122009d25cda7b976cfa6ae964f83ec0189102590a9d",
+   "drive": "1GqWT3y4TxhpPI7_dn8vU7tW2WsEdxZT-",
    "notes": [
-    "인터넷이 잠깐 끊겨도 넘기지 않고 그 자리에서 이어서",
-    "재생 기록·진단 정보 복사"
+    "오토 목록이 바로 새로 고쳐짐",
+    "인터넷이 잠깐 끊겨도 그 자리에서 이어서"
    ]
   },
   "com.featherx.tube.car": {
    "name": "카튜브",
-   "ver": "0.7.6.48",
-   "code": 706048,
-   "size": 6467603,
-   "sha256": "da7fab77219346f3e1159c6dcb83146a3266445ca39fb3da4f6346f14bd2d060",
-   "drive": "1AKQIubfUdunfaOKibrnwUx3io8lDbBmO",
+   "ver": "0.7.7.51",
+   "code": 707051,
+   "size": 6468183,
+   "sha256": "4d0dff9740710d46fef2f77891e64300beb32c1677c4db00addac9c6b4e31118",
+   "drive": "1DMmwPRy767YH-w5vqKEDeqMqTH0SCGcw",
    "notes": [
-    "인터넷이 잠깐 끊겨도 넘기지 않고 그 자리에서 이어서",
-    "재생 기록·진단 정보 복사"
+    "오토 목록이 바로 새로 고쳐짐",
+    "인터넷이 잠깐 끊겨도 그 자리에서 이어서"
    ]
   },
   "com.featherx.music": {
    "name": "깃털뮤직",
-   "ver": "0.1.6.48",
-   "code": 106048,
-   "size": 6501786,
-   "sha256": "19e2e9e531df679dd07f8446078a9c9e350628a67fbb2c44a39a60ed1c33f375",
-   "drive": "1W5SmmhL2VEFU1swmAOZYCM7dnoa0eIBf",
+   "ver": "0.1.7.51",
+   "code": 107051,
+   "size": 6503662,
+   "sha256": "fcd3466842a4b49d0cda98ec0acac56353810cb4bc6b06b785b6205ecebc9c87",
+   "drive": "1GDPkQ7EWL3eW2hITAqbhMfe8K6W7Hz34",
    "notes": [
-    "곡 중간 멈춤 고침 — 인터넷이 끊기면 그 자리에서 이어서",
-    "안드로이드 오토에서 키즈 모드 켜기·끄기"
+    "오토: 보관함 옆 '키즈 모드' 탭 — 누르면 모든 탭이 동요로",
+    "오토에서 차트 곡을 틀면 첫 곡부터 이어서"
    ]
   }
  }
