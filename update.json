@@ -4,36 +4,36 @@
  "apps": {
   "com.featherx.tube": {
    "name": "깃털 튜브",
-   "ver": "0.7.4.37",
-   "code": 704037,
-   "size": 6391083,
-   "sha256": "67e518a3d0d71b002d004bbd412863444525bb9d57140e3251d1c0a291886bdd",
-   "drive": "1DE-LqWhGbGJfxAVSDb0HiyppKn8lRf8g",
+   "ver": "0.7.4.41",
+   "code": 704041,
+   "size": 6424447,
+   "sha256": "4212ddfcc411ac2389748ab28663fd66816d7e2899c7fec9a14b9c553117cf14",
+   "drive": "19FSYLbL-FFQrx5s0UazSVnQP5OIG9Ckf",
    "notes": [
-    "자동 업데이트 — 새 판이 나오면 알아서 바뀜"
+    "곡 찾기 — 어린이 콘텐츠 이름 한글·영어 묶음(핑크퐁 등)"
    ]
   },
   "com.featherx.tube.car": {
    "name": "카튜브",
-   "ver": "0.7.4.37",
-   "code": 704037,
-   "size": 6393495,
-   "sha256": "dc5f40814272722a4a90e19508dc67baf0d4aa5a271abe8811f8647d732269cf",
-   "drive": "1rSsnEJ6xPoSvMnAHsvv25QmwMNeMcEWe",
+   "ver": "0.7.4.41",
+   "code": 704041,
+   "size": 6426863,
+   "sha256": "e4d9e7d0a5bf1cefb8bd216b6136c428de5991d8a14a8a4c46d82ed00233c8c7",
+   "drive": "19fyerLsvaMB-cTPQPdcTh5H8I_nBKxgG",
    "notes": [
-    "자동 업데이트 — 새 판이 나오면 알아서 바뀜"
+    "곡 찾기 — 어린이 콘텐츠 이름 한글·영어 묶음(핑크퐁 등)"
    ]
   },
   "com.featherx.music": {
    "name": "깃털뮤직",
-   "ver": "0.1.2.37",
-   "code": 102037,
-   "size": 6383030,
-   "sha256": "a5842752ec3a61ef88fa94b020bef1e4e016d3405507de0408822091dfd25f4c",
-   "drive": "1vcoIz0D4PY-tqEW2XsryBDtNX2_gcqCF",
+   "ver": "0.1.4.41",
+   "code": 104041,
+   "size": 6442150,
+   "sha256": "33ae225006a0843d886b7bdb232d9e6056587037a7ed65cbcd6e03b2db3c5964",
+   "drive": "1Me9zHIWA3SaKrctCh3t206g9r8h46vzo",
    "notes": [
-    "자동 업데이트 — 새 판이 나오면 알아서 바뀜",
-    "차트 새로 받기 설정·기준 시각"
+    "키즈 모드 — 동요 차트·추천·검색·보관함",
+    "안드로이드 오토 — 홈·차트·장르·보관함 탭, 섞어 듣기"
    ]
   }
  }
