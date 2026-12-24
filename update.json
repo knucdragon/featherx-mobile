@@ -4,35 +4,38 @@
  "apps": {
   "com.featherx.tube": {
    "name": "깃털 튜브",
-   "ver": "0.7.5.43",
-   "code": 705043,
-   "size": 6441811,
-   "sha256": "7e03bb1ccd0797b448cff17c314117ef6e6647df0cbae2b35c532ed74bb19ba7",
-   "drive": "1RwR0wnMg6dWDqYq_KCzlMoGhUHUo3u-_",
+   "ver": "0.7.6.48",
+   "code": 706048,
+   "size": 6465163,
+   "sha256": "d99ee196e127e8e87d13f07c36af0e85fc3ee3e98c7aa04a36eefe8b26fcf822",
+   "drive": "1CsMsl_XzbG30_t-yH4yZ_ILEJURs8BW8",
    "notes": [
-    "어린이용 영상(핑크퐁·뽀로로·동요)도 재생 — 막히면 두 번째 통로로 다시 받음"
+    "인터넷이 잠깐 끊겨도 넘기지 않고 그 자리에서 이어서",
+    "재생 기록·진단 정보 복사"
    ]
   },
   "com.featherx.tube.car": {
    "name": "카튜브",
-   "ver": "0.7.5.43",
-   "code": 705043,
-   "size": 6444227,
-   "sha256": "52a5ec49c91722c74207a2274e31557da68896ef6a1622f81d49d3dcd0576bfc",
-   "drive": "1OxgQiG66mA1k7L0bynxaXKh_QmuSnnjo",
+   "ver": "0.7.6.48",
+   "code": 706048,
+   "size": 6467603,
+   "sha256": "da7fab77219346f3e1159c6dcb83146a3266445ca39fb3da4f6346f14bd2d060",
+   "drive": "1AKQIubfUdunfaOKibrnwUx3io8lDbBmO",
    "notes": [
-    "어린이용 영상(핑크퐁·뽀로로·동요)도 재생 — 막히면 두 번째 통로로 다시 받음"
+    "인터넷이 잠깐 끊겨도 넘기지 않고 그 자리에서 이어서",
+    "재생 기록·진단 정보 복사"
    ]
   },
   "com.featherx.music": {
    "name": "깃털뮤직",
-   "ver": "0.1.5.43",
-   "code": 105043,
-   "size": 6458198,
-   "sha256": "28c094357a0697bda0851648daa88c3b469e5d5a3643f1df0d2a52db1f762dfb",
-   "drive": "130OIeypBCCxggaljXoW69sHhsFSm9tTf",
+   "ver": "0.1.6.48",
+   "code": 106048,
+   "size": 6501786,
+   "sha256": "19e2e9e531df679dd07f8446078a9c9e350628a67fbb2c44a39a60ed1c33f375",
+   "drive": "1W5SmmhL2VEFU1swmAOZYCM7dnoa0eIBf",
    "notes": [
-    "어린이용 영상(핑크퐁·뽀로로·동요)도 재생 — 막히면 두 번째 통로로 다시 받음"
+    "곡 중간 멈춤 고침 — 인터넷이 끊기면 그 자리에서 이어서",
+    "안드로이드 오토에서 키즈 모드 켜기·끄기"
    ]
   }
  }
