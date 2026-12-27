@@ -4,36 +4,37 @@
  "apps": {
   "com.featherx.tube": {
    "name": "깃털 튜브",
-   "ver": "0.7.8.55",
-   "code": 708055,
-   "size": 6482239,
-   "sha256": "6b40221512c86443d1a02761341f091ab191c1fe2aa9cc7a0673abde0ee32395",
-   "drive": "1ayIGeMk3WYKvnEeWRJkYFKjeQaLgcIV4",
+   "ver": "0.7.9.62",
+   "code": 709062,
+   "size": 6556399,
+   "sha256": "841191dff4be0e098fd585cb65be534bc1e643e96a9176139d537574b6824971",
+   "drive": "1wLJdztq5nVHvp-LB6LZHzIqZqgdwdIlv",
    "notes": [
     "재생 엔진 정리 (깃털뮤직과 함께)"
    ]
   },
   "com.featherx.tube.car": {
    "name": "카튜브",
-   "ver": "0.7.8.55-car",
-   "code": 708055,
-   "size": 6484687,
-   "sha256": "3ebbfab525d147b443e110721d7ee0340ce95131236f1a2220e586d76d9d9030",
-   "drive": "1F8tDfkb25BTye2vvNC4ESkwEii1YiQ2R",
+   "ver": "0.7.9.62-car",
+   "code": 709062,
+   "size": 6558819,
+   "sha256": "6ea82523a0929c01536183224541b9d8c7ffc01f1a5d7568ac25299c59f98043",
+   "drive": "17QM4tpE3l4tx1N5JFKLgW3CkQq80Kwh2",
    "notes": [
     "재생 엔진 정리 (깃털뮤직과 함께)"
    ]
   },
   "com.featherx.music": {
    "name": "깃털뮤직",
-   "ver": "0.1.8.55",
-   "code": 108055,
-   "size": 6530614,
-   "sha256": "24dfc17d4ff5e2306d1414d70d299c4e41903d34b216661cc7f270c14d9b59c2",
-   "drive": "1KUUrD0ca1cPS6_8iH12KK30ZMAoW3zxm",
+   "ver": "0.1.9.62",
+   "code": 109062,
+   "size": 6556278,
+   "sha256": "4cd811a7358662606c534841e3f65b8fc1b3d7d9aafebddedca6546b20b399cd",
+   "drive": "12AHRC97ZNHGF11hW7cuRA1UeA_OnuwSs",
    "notes": [
-    "📻 라디오 탭 — 교통방송·KBS·MBC·SBS 등 실시간 방송",
-    "오토: 홈 · 라디오 · 보관함 · 키즈 모드 (차트는 홈 안으로)"
+    "라디오 끊김 해결 · ⭐ 즐겨찾기 (폰·오토 맨 위)",
+    "오토 재생 화면 ♡좋아요·👎싫어요·＋담기, 앨범아트 선명하게",
+    "일반 모드 추천에 동요가 안 섞임"
    ]
   }
  }
