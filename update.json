@@ -4,36 +4,35 @@
  "apps": {
   "com.featherx.tube": {
    "name": "깃털 튜브",
-   "ver": "0.7.11.66",
-   "code": 711066,
-   "size": 6571031,
-   "sha256": "3a17dff8575260971fbb23244f0111e9db3d3bbad1c05ad10209f2ea40098df6",
-   "drive": "16SERz8IVCuyasnKOnylzuf64HefSwsC3",
+   "ver": "0.7.12.68",
+   "code": 712068,
+   "size": 6572939,
+   "sha256": "0fac5de38d40ba56fa54752517f4d2b64af20d7b3d6bdd414d8f2e03aac7abcb",
+   "drive": "1yKpqWAv7NJtgQ9DzA1ZZ3CoplLunBDJE",
    "notes": [
     "재생 엔진 정리 (깃털뮤직과 함께)"
    ]
   },
   "com.featherx.tube.car": {
    "name": "카튜브",
-   "ver": "0.7.11.66-car",
-   "code": 711066,
-   "size": 6573447,
-   "sha256": "1f71514ea4bbc2fbec76b5a1b2171fca4d19e59b7248b2f9d276b3e57a5d322a",
-   "drive": "1IoCuTCHZzCyjeJvGyuDeVKj5MOHyFRHK",
+   "ver": "0.7.12.68-car",
+   "code": 712068,
+   "size": 6575363,
+   "sha256": "c0d01843d47ffac2cf9500bbbdfeb07e171d072637950319009a9a4380bb4b96",
+   "drive": "1u3uB33w2SF7lbDZm9prsGS-rXuEFGKRf",
    "notes": [
     "재생 엔진 정리 (깃털뮤직과 함께)"
    ]
   },
   "com.featherx.music": {
    "name": "깃털뮤직",
-   "ver": "0.2.1.66",
-   "code": 201066,
-   "size": 6586266,
-   "sha256": "ef979f299ab823968da581af86519bf99dce606c7c7784d6353fec26659bef44",
-   "drive": "1WZ7rFp7ojGKe49bI83Lj6oEH7nNnIe-y",
+   "ver": "0.2.2.68",
+   "code": 202068,
+   "size": 6598726,
+   "sha256": "abd78c93072acb0b599fa7d53d02829859f40504cc20967a759ad1054d9dd366",
+   "drive": "1uuaEg-se6zdXKa67iPRdZiSDwZHUmJFD",
    "notes": [
-    "🎵 라디오 지금 나오는 곡 (MBC·SBS — 폰·오토)",
-    "'라디오에서 나온 곡' 목록 — 나중에 찾아 듣기"
+    "🔍 라디오 곡 찾기 — KBS·CBS·교통방송 등도 버튼으로 (폰·오토)"
    ]
   }
  }
