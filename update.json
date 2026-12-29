@@ -1,40 +1,39 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-29",
  "about": "깃털x 모바일 앱 자동 업데이트 목록 — 배포한 판만",
  "apps": {
   "com.featherx.tube": {
    "name": "깃털 튜브",
-   "ver": "0.7.9.62",
-   "code": 709062,
-   "size": 6556399,
-   "sha256": "841191dff4be0e098fd585cb65be534bc1e643e96a9176139d537574b6824971",
-   "drive": "1wLJdztq5nVHvp-LB6LZHzIqZqgdwdIlv",
+   "ver": "0.7.10.63",
+   "code": 710063,
+   "size": 6570183,
+   "sha256": "694dc6a7c4573049e48da5aa8cf2f8df997121c68747a742be0499921eeb93e1",
+   "drive": "1-sFToT9kBNqQKMmlU07Do7wBAsEAQPSK",
    "notes": [
     "재생 엔진 정리 (깃털뮤직과 함께)"
    ]
   },
   "com.featherx.tube.car": {
    "name": "카튜브",
-   "ver": "0.7.9.62-car",
-   "code": 709062,
-   "size": 6558819,
-   "sha256": "6ea82523a0929c01536183224541b9d8c7ffc01f1a5d7568ac25299c59f98043",
-   "drive": "17QM4tpE3l4tx1N5JFKLgW3CkQq80Kwh2",
+   "ver": "0.7.10.63-car",
+   "code": 710063,
+   "size": 6572599,
+   "sha256": "b3948a5cad16e9543d9bf16f7b5b3af1c02c9cee66f6ae24ee37c9f7097ea613",
+   "drive": "12cF6WmugDGUwjXmDYnSQhmWQgdnWIPW5",
    "notes": [
     "재생 엔진 정리 (깃털뮤직과 함께)"
    ]
   },
   "com.featherx.music": {
    "name": "깃털뮤직",
-   "ver": "0.1.9.62",
-   "code": 109062,
-   "size": 6556278,
-   "sha256": "4cd811a7358662606c534841e3f65b8fc1b3d7d9aafebddedca6546b20b399cd",
-   "drive": "12AHRC97ZNHGF11hW7cuRA1UeA_OnuwSs",
+   "ver": "0.2.0.63",
+   "code": 200063,
+   "size": 6572034,
+   "sha256": "912b12c780db2b83f6cf1fbb4f13d5a9d805c349ce0e8a054b19b664131c0c99",
+   "drive": "1XDBeN66P858A7XAqkNFJYAKZi8vsjOhz",
    "notes": [
-    "라디오 끊김 해결 · ⭐ 즐겨찾기 (폰·오토 맨 위)",
-    "오토 재생 화면 ♡좋아요·👎싫어요·＋담기, 앨범아트 선명하게",
-    "일반 모드 추천에 동요가 안 섞임"
+    "📻 라디오 지금 방송 — 프로그램 이름·방송 시간·그림 (폰·오토)",
+    "라디오 탭 칸 아래 지금 방송"
    ]
   }
  }
