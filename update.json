@@ -4,36 +4,36 @@
  "apps": {
   "com.featherx.tube": {
    "name": "깃털 튜브",
-   "ver": "0.7.13.72",
-   "code": 713072,
-   "size": 6574315,
-   "sha256": "390238c1d9cdf6360c323bf07a8d2aed1abb5a9187ac686866e8ff4af651c57b",
-   "drive": "1xaj01e2MoaBLTRg4nXviUljjQawQRLjs",
+   "ver": "0.7.14.74",
+   "code": 714074,
+   "size": 6578831,
+   "sha256": "d3bcf4fae6828547e9beb728eeeb0c972486bdb6ced33d2fe9b4f2dd921c1508",
+   "drive": "10rpgt5uGBDv_-j-i-uzh_djB3SsWpapX",
    "notes": [
-    "재생 엔진 정리 (깃털뮤직과 함께)"
+    "1분쯤에서 영상이 멈추던 문제 고침"
    ]
   },
   "com.featherx.tube.car": {
    "name": "카튜브",
-   "ver": "0.7.13.72-car",
-   "code": 713072,
-   "size": 6576739,
-   "sha256": "b55be4aa1184f792c4c282d477855a2abb81ed721fb7f4c9ca570ec9f82fc211",
-   "drive": "1vtelCWumMjCOJzwqjcSRZKRlI000JAeM",
+   "ver": "0.7.14.74-car",
+   "code": 714074,
+   "size": 6581239,
+   "sha256": "3483f7f1bd2fa90d976c77044fabea6febce61422b2f3f24d18be0f1de26f5f3",
+   "drive": "1u9HoXRqQCCzpkpFCAnFz3hujnMLILTWe",
    "notes": [
-    "재생 엔진 정리 (깃털뮤직과 함께)"
+    "1분쯤에서 영상이 멈추던 문제 고침"
    ]
   },
   "com.featherx.music": {
    "name": "깃털뮤직",
-   "ver": "0.2.3.72",
-   "code": 203072,
-   "size": 6609554,
-   "sha256": "8c71b2927473fcb75d1f87421c7b9f6420e3053779cf8b5df4e97f5f89b88fc3",
-   "drive": "122L8bofYFktznd7CKokJRJI7obsXZ_Fx",
+   "ver": "0.2.4.74",
+   "code": 204074,
+   "size": 6618722,
+   "sha256": "3fc44e667e76340223f1fc3f414f6e478d16d5ea41a1c4b7a9e01017ef3e5aec",
+   "drive": "1eAKEvVUK25rsyT-HsJdYqBB2WkHpvYlS",
    "notes": [
-    "🎙 이 음악 뭐지? — 주변에서 들리는 음악 찾기",
-    "곡 찾기에서 엉뚱한 곡이 나오던 문제 고침"
+    "1분쯤에서 노래가 멈추던 문제 고침",
+    "오토 재생 화면: 멜론·지니·스포티파이 순위, 한 줄 가사"
    ]
   }
  }
