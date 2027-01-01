@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31",
+ "updated": "2027-01-01",
  "about": "깃털x 모바일 앱 자동 업데이트 목록 — 배포한 판만",
  "apps": {
   "com.featherx.tube": {
@@ -26,14 +26,14 @@
   },
   "com.featherx.music": {
    "name": "깃털뮤직",
-   "ver": "0.2.4.74",
-   "code": 204074,
-   "size": 6618722,
-   "sha256": "3fc44e667e76340223f1fc3f414f6e478d16d5ea41a1c4b7a9e01017ef3e5aec",
-   "drive": "1eAKEvVUK25rsyT-HsJdYqBB2WkHpvYlS",
+   "ver": "0.2.5.76",
+   "code": 205076,
+   "size": 6621098,
+   "sha256": "b5f7d2e23a2a16b51734e01fb252f87ac1843c78b05e1b989937855f3be73ac2",
+   "drive": "1CvpgjRIxa7lGNTQWmOUwbMWYHijS9IVH",
    "notes": [
-    "1분쯤에서 노래가 멈추던 문제 고침",
-    "오토 재생 화면: 멜론·지니·스포티파이 순위, 한 줄 가사"
+    "오토 재생 화면: 길어서 잘리던 글이 좌우로 왔다 갔다",
+    "1분쯤에서 노래가 멈추던 문제 고침"
    ]
   }
  }
